@@ -1,0 +1,18 @@
+{
+  "_comment": "Runtime configuration for Prism. Derived from data/gateway_config.sample.json (provider names, model names and alias names are unchanged) with explicit upstream timeouts and a circuit breaker added. To add a real provider, append an entry to 'providers' (use api_key_env so the secret stays in the environment), add its models to data/model_pricing.json, then reference them in an alias chain - see README 'Adding a real provider'.",
+  "providers": [
+    { "name": "alpha", "base_url": "http://localhost:19001/v1", "api_key": "mock-key-alpha", "timeout_ms": 2000, "stream_idle_timeout_ms": 2000 },
+    { "name": "beta",  "base_url": "http://localhost:9002/v1", "api_key": "mock-key-beta",  "timeout_ms": 2000, "stream_idle_timeout_ms": 2000 }
+  ],
+  "model_aliases": {
+    "fast":  { "primary": "alpha-small", "fallbacks": ["beta-small"] },
+    "smart": { "primary": "alpha-large", "fallbacks": ["beta-large"] },
+    "auto":  {
+      "_comment": "smart router: the gateway classifies each prompt's difficulty and routes to a tier",
+      "route_by_difficulty": { "simple": "fast", "complex": "smart" }
+    }
+  },
+  "retry": { "max_attempts": 3, "initial_backoff_ms": 200, "backoff_multiplier": 2 },
+  "breaker": { "failure_threshold": 3, "cooldown_ms": 3000 },
+  "degradation": { "error_rate_threshold": 0.5, "window_seconds": 60, "p95_latency_ms": 5000 }
+}

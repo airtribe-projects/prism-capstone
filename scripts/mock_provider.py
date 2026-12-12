@@ -4,7 +4,7 @@
 Zero dependencies (Python 3.9+ stdlib only). Run two on different ports to
 simulate a multi-provider setup:
 
-    python3 mock_provider.py --port 9001 --name alpha
+    python3 mock_provider.py --port 19001 --name alpha
     python3 mock_provider.py --port 9002 --name beta
 
 Endpoints:
@@ -209,7 +209,7 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("--port", type=int, default=9001)
+    parser.add_argument("--port", type=int, default=19001)
     parser.add_argument("--name", default="alpha", help="provider name; serves <name>-small and <name>-large")
     parser.add_argument("--api-key", default=None, help="if set, require this exact bearer token")
     args = parser.parse_args()

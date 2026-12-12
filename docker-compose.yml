@@ -1,0 +1,25 @@
+# Optional infrastructure for running Prism against real databases.
+#   docker compose up -d postgres            then DATABASE_URL=postgresql://prism:prism@localhost:5432/prism
+#   docker compose up -d mongo               then MONGO_URL=mongodb://localhost:27017   (analytics mirror)
+# The gateway itself runs with `npm start`; it does not need Docker.
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: prism
+      POSTGRES_PASSWORD: prism
+      POSTGRES_DB: prism
+    ports: ['5432:5432']
+    volumes: ['pgdata:/var/lib/postgresql/data']
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U prism']
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  mongo:
+    image: mongo:7
+    ports: ['27017:27017']
+    volumes: ['mongodata:/data/db']
+volumes:
+  pgdata:
+  mongodata:

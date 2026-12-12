@@ -1,0 +1,40 @@
+{"id": "hold_001", "expected_tier": "fast", "note": "short, easy fact", "prompt": "What is the boiling point of water in Fahrenheit?"}
+{"id": "hold_002", "expected_tier": "smart", "note": "trap: short but deep distributed-systems reasoning", "prompt": "Why does Raft require a majority quorum, and what breaks if we allow leader election with a minority?"}
+{"id": "hold_003", "expected_tier": "fast", "note": "short, easy summary", "prompt": "Summarize this sentence in five words: 'The quarterly meeting has been moved to Thursday afternoon because the conference room is unavailable on Wednesday.'"}
+{"id": "hold_004", "expected_tier": "smart", "note": "algorithm analysis", "prompt": "Derive the time complexity of building a binary heap from an unsorted array and explain why it is O(n) rather than O(n log n)."}
+{"id": "hold_005", "expected_tier": "fast", "note": "short, easy edit", "prompt": "Fix the grammar: 'Me and him goes to the store yesterday.'"}
+{"id": "hold_006", "expected_tier": "smart", "note": "complex design task", "prompt": "Design a schema and indexing strategy for a time-series metrics store that must support 1M writes per second and 90 days of retention. Justify the trade-offs."}
+{"id": "hold_007", "expected_tier": "fast", "note": "short, easy fact", "prompt": "Who wrote Pride and Prejudice?"}
+{"id": "hold_008", "expected_tier": "smart", "note": "comparison and recommendation", "prompt": "Compare optimistic and pessimistic locking for a ticket-booking system under flash-sale load and recommend an approach."}
+{"id": "hold_009", "expected_tier": "fast", "note": "short, easy translation/list", "prompt": "List the days of the week in German."}
+{"id": "hold_010", "expected_tier": "smart", "note": "trap: short but multi-step estimation", "prompt": "Estimate the storage needed to keep one year of video from 500 security cameras. Show your assumptions."}
+{"id": "hold_011", "expected_tier": "fast", "note": "short, easy definition", "prompt": "What does the acronym API stand for?"}
+{"id": "hold_012", "expected_tier": "smart", "note": "trap: short but requires a proof", "prompt": "Prove that there are infinitely many prime numbers."}
+{"id": "hold_013", "expected_tier": "fast", "note": "short, easy conversion", "prompt": "Convert 5 kilometers to miles."}
+{"id": "hold_014", "expected_tier": "smart", "note": "trap: shortish but expert debugging", "prompt": "Our Postgres replica lag spikes every night at 02:00. List likely causes ranked by probability and how to verify each."}
+{"id": "hold_015", "expected_tier": "fast", "note": "short, easy vocabulary", "prompt": "Give me a synonym for 'happy'."}
+{"id": "hold_016", "expected_tier": "smart", "note": "algorithm with explanation", "prompt": "Write a function to detect a cycle in a directed graph and explain its complexity and correctness."}
+{"id": "hold_017", "expected_tier": "fast", "note": "trap: long input, trivial classification", "prompt": "Here is a customer review: 'The delivery was quick, the packaging was neat, and the headphones sound great, but the manual was missing and support took two days to reply.' Is the overall sentiment positive or negative?"}
+{"id": "hold_018", "expected_tier": "smart", "note": "deep messaging semantics", "prompt": "Explain the trade-offs between at-least-once and exactly-once delivery in a message queue, and how idempotency keys change the picture."}
+{"id": "hold_019", "expected_tier": "fast", "note": "trap: long-ish input, trivial arithmetic", "prompt": "Below is a CSV of five orders. id,amount; 1,20; 2,35; 3,15; 4,50; 5,10. What is the total of the amount column?"}
+{"id": "hold_020", "expected_tier": "smart", "note": "complex planning task", "prompt": "Draft a rollout plan for introducing feature flags to a legacy monolith, including how to measure success and handle rollback."}
+{"id": "hold_021", "expected_tier": "fast", "note": "short, easy text edit", "prompt": "Capitalize the first letter of every word in: 'the quick brown fox jumps over the lazy dog'."}
+{"id": "hold_022", "expected_tier": "smart", "note": "trap: short but deep reasoning", "prompt": "Why might a CRDT-based collaborative editor still show intent-violating merges? Give two concrete examples."}
+{"id": "hold_023", "expected_tier": "fast", "note": "short, easy fact", "prompt": "What year did the Berlin Wall fall?"}
+{"id": "hold_024", "expected_tier": "smart", "note": "architecture trade-off", "prompt": "Evaluate whether we should shard our users table by user_id hash or by region. Consider hot partitions, resharding cost, and data-residency rules."}
+{"id": "hold_025", "expected_tier": "fast", "note": "short, easy writing", "prompt": "Write a friendly two-sentence greeting for a newsletter."}
+{"id": "hold_026", "expected_tier": "smart", "note": "expert debugging", "prompt": "A Kubernetes pod keeps getting OOMKilled even though the heap is capped well below the limit. What could explain it and how would you diagnose it?"}
+{"id": "hold_027", "expected_tier": "fast", "note": "short, easy fact", "prompt": "How many days are in a leap year?"}
+{"id": "hold_028", "expected_tier": "smart", "note": "trap: short but requires a proof", "prompt": "Show that the harmonic series diverges."}
+{"id": "hold_029", "expected_tier": "fast", "note": "short, easy rewrite", "prompt": "Rewrite this in passive voice: 'The committee approved the proposal.'"}
+{"id": "hold_030", "expected_tier": "smart", "note": "design with trade-offs", "prompt": "How would you design a rate limiter that is fair across tenants but still lets a single tenant burst? Discuss token bucket versus sliding window."}
+{"id": "hold_031", "expected_tier": "fast", "note": "short, easy fact", "prompt": "Name three primary colors."}
+{"id": "hold_032", "expected_tier": "smart", "note": "trap: short but requires a proof", "prompt": "Prove or disprove: every connected graph with n vertices has at least n-1 edges."}
+{"id": "hold_033", "expected_tier": "fast", "note": "short, easy language", "prompt": "What is the plural of 'cactus'?"}
+{"id": "hold_034", "expected_tier": "smart", "note": "complex planning task", "prompt": "Plan a migration from a self-hosted MySQL cluster to a managed Postgres service with minimal downtime, covering schema conversion, data sync, cutover and rollback."}
+{"id": "hold_035", "expected_tier": "fast", "note": "trap: long input, trivial extraction", "prompt": "Here is a meeting invite: 'Team sync, Tuesday 14 July, 10:30 to 11:15, Room Aurora, bring your laptops. Dial-in: 555-0134.' What room is the meeting in?"}
+{"id": "hold_036", "expected_tier": "smart", "note": "deep storage-systems question", "prompt": "Explain how a write-ahead log guarantees durability and what happens if the disk lies about fsync."}
+{"id": "hold_037", "expected_tier": "fast", "note": "short, easy arithmetic", "prompt": "Is 221 a prime number?"}
+{"id": "hold_038", "expected_tier": "smart", "note": "architecture critique", "prompt": "Critique this architecture: a single Redis instance is used as cache, session store, job queue and rate limiter for a payments app. What are the failure modes and what would you change?"}
+{"id": "hold_039", "expected_tier": "fast", "note": "short, easy formatting", "prompt": "Turn this into a bullet list: apples, oranges, bananas, grapes."}
+{"id": "hold_040", "expected_tier": "smart", "note": "distributed transactions", "prompt": "Suppose two services must update their databases atomically but cannot share a transaction. Describe the saga pattern, its failure handling, and when you would avoid it."}

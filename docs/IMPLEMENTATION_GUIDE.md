@@ -26,7 +26,7 @@ Before working on Good To Have or Stretch items, make sure you can check off eve
 ### Step 1: Run the Mock Providers
 
 ```bash
-python3 scripts/mock_provider.py --port 9001 --name alpha
+python3 scripts/mock_provider.py --port 19001 --name alpha
 python3 scripts/mock_provider.py --port 9002 --name beta
 ```
 
